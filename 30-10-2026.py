@@ -29,3 +29,11 @@ daftarlagu.insert(1, "everything u are")
 daftarlagu.append("aitakatta (eww)")
 daftarlagu.pop(0)
 print("hasil akhir:", daftarlagu)
+
+
+# 3)
+tas = ["pedang kayu", "perisai besi"]
+tas.insert(0, "potion darah")
+tas.insert(2, "bursa panah")
+tas.pop()
+print("hasil akhir:", tas)
