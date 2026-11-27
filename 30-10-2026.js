@@ -35,3 +35,14 @@ daftarlagu.splice(1, 0, "everything u are");
 daftarlagu.push("aitakatta (eww)");
 daftarlagu.shift();
 console.log("hasil akhir:", daftarlagu);
+
+
+// 3)
+let tas = ["pedang kayu", "perisai besi"];
+
+console.log(tas[0]);
+
+tas.splice(0, 0, "potion darah");
+tas.splice(2, 0, "bursa panah");
+tas.pop();
+console.log("hasil akhir:", tas);
